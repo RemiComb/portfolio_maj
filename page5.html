@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+    <style>
+        .competence-image-small {
+            max-width: 70%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+        }
+    </style>
+    <title>Projets - Portfolio Rémi Combette</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="p250.jpg" alt="Photo de profil" class="profile-img" />
+            <div class="header-text">
+                <h1>Portfolio de Rémi Combette</h1>
+                <p>Étudiant en 3ème année de BUT Réseaux & Télécoms - parcours Cybersécurité</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="index.html">À propos de moi</a></li>
+            <li><a href="page2.html">Formation</a></li>
+            <li><a href="page3.html">Expériences</a></li>
+            <li><a href="page4.html">Compétences</a></li>
+            <li><a href="page5.html" class="active">Projets</a></li>
+            <li><a href="page6.html">Divers</a></li>
+            <li><a href="page7.html">Contact</a></li>
+            <li><a href="page8.html">CV</a></li>
+        </ul>
+    </nav>
+
+    <div class="separator"></div>
+    <main>
+        <section class="banner">
+            <h2>Projets</h2>
+
+
+
+
+
+
+<p class="small-text">
+    <strong>Projet de sécurisation et supervision d’infrastructure</strong><br><br>
+
+    <b>Contexte</b> : Projet réalisé en groupe dans le cadre du BUT Réseaux & Télécommunications.<br>
+
+    <b>Objectif</b> : Concevoir une infrastructure virtualisée réaliste, simuler une attaque informatique complète sur un système d’information, mettre en place des outils de supervision puis sécuriser l’infrastructure afin de bloquer les attaques reproduites.<br><br>
+
+    <b>Travail réalisé</b> : Nous avons conçu une maquette réseau comprenant plusieurs serveurs Debian, un Active Directory Windows Server, un pare-feu Stormshield, une plateforme Splunk ainsi qu’une machine Kali Linux d’attaque.<br><br>
+
+    Nous avons simulé un scénario d’attaque réaliste basé sur l’exploitation d’un serveur FTP vulnérable exposé en DMZ. Après une phase de reconnaissance et d’exploitation, nous avons effectué du pivoting vers le réseau interne, des scans réseau, des attaques SSH par force brute, une élévation de privilèges ainsi qu’une compromission Active Directory via EternalBlue.<br><br></p>
+
+    <img src="schela.png" alt="A" class="competence-image-small">
+<p class="image-caption" style="text-align: center;">
+    Maquette du réseau mis en service
+</p><br>
+
+    <p class="small-text">Nous avons ensuite mis en place différents outils de détection et de supervision comme Suricata, Splunk et Velociraptor afin de détecter les activités malveillantes, centraliser les logs et isoler certaines machines compromises.</p><br><br>
+
+    <img src="log.png" alt="A" class="competence-image-small">
+<p class="image-caption" style="text-align: center;">
+    Visualisation des logs Suricata sur Splunk
+</p><br>
+
+    <p class="small-text">Enfin, nous avons sécurisé l’infrastructure en renforçant les règles du pare-feu Stormshield, en mettant en place un bastion SSH, une authentification par clé SSH et MFA, ainsi qu’une segmentation réseau plus stricte empêchant le scénario d’attaque initial.</p><br><br>
+
+    <img src="pf.png" alt="A" class="competence-image-small">
+<p class="image-caption" style="text-align: center;">
+    Règles de sécurité du pare-feu
+</p><br>
+
+    <p class="small-text"><b>Résultat</b> : Ce projet m’a permis d’approfondir mes compétences en cybersécurité, supervision réseau, administration système Linux/Windows et analyse d’attaque. Il m’a également permis de travailler sur une architecture complète mêlant attaque, détection et sécurisation d’un système d’information.</p><br><br>
+</p>
+
+
+
+
+
+            <p class="small-text">
+                <strong>Projet de Pentest</strong><br><br>
+                <b>Contexte</b> : Ce projet a été réalisé en binôme et en autonomie.<br>
+                <b>Objectif</b> : Chercher des failles de sécurité sur des machines virtuelles cibles pour faire une escalade de privilèges et accéder à un compte administrateur/root<br>
+                <b>Travail réalisé</b> : On démarre le projet avec 5 machines à "Pentester" de la plus simple à la plus difficile. <br>
+                Une des plus marquantes était la dernière, la machine Black Pearl. J'ai commencé par vérifier ses ports ouverts grâce à la commande Nmap. Un service HTTP est actif donc je me rends sur son site web. Je cherche alors dans le code source et je trouve un nom de domaine (ci-dessous le code source).<br><br>
+                <img src="p1.png" alt="A" class="competence-image-small"><br><br>
+                Je rajoute ce nom de domaine dans mon fichier resolv.conf et j'accède à un autre site web hébergé en parallèle. J'effectue ensuite un Gobuster, une attaque par force brute pour chercher des répertoires cachés sur ce service HTTP. Je trouve une nouvelle page web NavigateCMS.<br><br>
+                <img src="navi.png" alt="A" class="competence-image-small"><br><br>
+                Je trouve par la suite une vulnérabilité sur le service NavigateCMS grâce à l'outil Metasploit. J'utilise ainsi cet exploit et le paramétrant correctement, ce qui me permet d'accéder au Shell de la machine. J'effectue enfin une escalade de privilèges grâce à LinPEAS pour devenir administrateur.<br><br>
+                <b>Résultat</b> : Je suis parvenu avec mon binôme à avoir les droits administrateurs sur 4 machines sur 5 en rédigeant un rapport détaillé sur comment on a procédé pour chaque machine.<br>
+                Ce projet m'a permis une meilleure compréhension des failles de sécurité courantes et de rédiger un rapport sur plusieurs mois expliquant au fil de l'eau mes idées et mes difficultés.<br><br>
+            </p><br>
+
+            <p class="small-text">
+                <strong>Projet Android Studio (langage Java)</strong><br><br>
+                <b>Contexte</b> : Ce projet a été réalisé seul et en autonomie.<br>
+                <b>Objectif</b> : Concevoir une application de messagerie instantanée d'entreprise en Java sur un système Android.<br>
+                <b>Travail réalisé</b> : Je me suis d'abord organisé avec la liste des différentes classes Java qui seront nécessaires, la prise en main du logiciel Android Studio et les différentes fonctionnalités à implémenter.<br><br>
+                J'ai conçu une page d'accueil où l'utilisateur peut créer un compte et se connecter.<br><br>
+                <img src="acc.png" alt="A" class="competence-image-small"><br><br>
+                Dans la page d'enregistrement, l'utilisateur entre un nom qui doit être unique (vérification dans une base de données avec SQLite), une adresse mail valide et un mot de passe sécurisé avec un indicateur dynamique.<br><br>
+                <img src="regi.png" alt="A" class="competence-image-small"><br><br>
+                Enfin, la page principale de l'application où l'on peut envoyer un message qui apparaîtra avec notre nom, d'une manière séparée des autres (en orange à droite), visible des autres utilisateurs et avec la possibilité d'être "Liké" grâce au bouton en cœur.<br><br>
+                <img src="mess.png" alt="A" class="competence-image-small"><br><br>
+                <b>Résultat</b> : Application fonctionnelle, aucun problème technique et base de données qui permet de stocker les messages et les informations des utilisateurs.<br>
+                Ce projet m'a permis de m'organiser de manière autonome sur plusieurs mois, et a renforcé mes compétences en langage Java et en gestion de base de données.<br><br>
+            </p>
+
+            <p class="small-text">
+                <strong>Projet Intégratif</strong><br><br>
+                <b>Contexte</b> : Ce projet a été réalisé en groupe de cinq sous la direction d'un enseignant.<br>
+                <b>Objectif</b> : Cette SAE a pour objectif d'utiliser l'ensemble des compétences acquises lors du BUT1 dans la mise en place d'un réseau fonctionnel pour une petite entreprise.<br>
+                <b>Travail réalisé</b> : Dans un premier lieu, nous avons rédigé un document contenant l'ensemble des besoins de l'entreprise ainsi que les solutions techniques.<br>
+                Ci-dessous, un schéma du réseau avec les équipements minimum que nous devons mettre en place pour répondre aux besoins de l'entreprise.<br><br>
+                <img src="ca.png" alt="Aquò's aqui Image" class="competence-image"><br><br>
+                Ensuite, nous devions réaliser ce projet à l'aide de quatre ordinateurs, des serveurs (DHCP, DNS, web...), un routeur, un switch avec VLANs, un point d'accès wifi, des téléphones (physiques et virtuels) ainsi qu'un pare-feu. Cet ensemble d'équipements nous permet de mettre en place ce réseau d'entreprise fonctionnel, tout en garantissant une fiabilité et une sécurité élevées.<br>
+                <b>Résultat</b> : Nous sommes parvenus à rendre notre réseau fonctionnel avec une gestion efficace des groupes d'utilisateurs grâce à Active Directory, ainsi que des logiciels préinstallés sur les postes de travail, un serveur d'appel, un analyseur de logs pour se protéger des attaques DHCP, un intranet permettant l'accès à la documentation et aux informations de l'entreprise, un service d'échange de fichiers, ainsi qu'un serveur mail interne à l'entreprise.<br><br>
+            </p>
+
+            <p class="small-text">
+                <strong>Mettre en place une solution informatique pour l’entreprise</strong><br><br>
+                <b>Contexte</b> : Travail réalisé seul sous la direction d'un enseignant.<br>
+                <b>Ojectif</b> : Développer en <b>Full Stack</b> une application de support informatique pour l'université. Il faut qu’un utilisateur puisse créer un ticket de support puis suivre l’avancement du traitement de son ticket. L’administrateur peut lui consulter les tickets, établir des ordres de priorité et les affecter aux techniciens. Ce projet a été réalisé en grande partie en <b>JavaScript</b>.<br>
+                <b>Travail réalisé</b> : Il faut tout d'abord réaliser la partie <b>Frontend</b> permettant un affichage côté client comme le montre l'image ci-dessous où l'on peut également apercevoir un ticket créé pour un problème d'imprimante.<br><br>
+                <img src="zz.png" alt="Aquò's aqui Image" class="competence-image"><br><br>
+                Ensuite, j'ai programmé la partie <b>Backend</b> et j'ai créé une base de données permettant de stocker les tickets avec MongoDB. J'ai également mis en place un serveur à l'aide d'Express. La difficulté principale ici résidait dans l'<b>optimisation</b> du code JavaScript nécessitant la création de plusieurs dossiers et fichiers reliés entre eux. Cela m'a permis d'apprendre comment mettre en place une application en Full Stack en utilisant des moyens d'optimisation couramment utilisés dans le monde de l'entreprise pour rendre le code plus compréhensible.<br>
+                Ci-dessous un extrait de code que j'ai écrit pour appeler des fonctions JavaScript présentes dans d'autres fichiers à des fins d'optimisation.<br><br>
+                <img src="zzz.png" alt="Aquò's aqui Image" class="competence-image"><br><br>
+                <b>Résultat</b> : Je suis ainsi parvenu à rendre mon application fonctionnelle. Un utilisateur peut créer, supprimer et modifier ses tickets. L'administrateur peut lui avoir accès aux tickets afin de répondre à la demande.<br><br>
+            </p>
+
+            <p class="small-text">
+                <strong>Construire un réseau informatique pour une petite structure</strong><br><br>
+                <b>Contexte</b> : Travail réalisé seul et en binôme sous la direction d'un enseignant.<br>
+                <b>Objectif</b> : Être capable de concevoir un réseau informatique moderne.<br>
+                <b>Travail réalisé</b> : Premièrement, de façon autonome, nous avons appris à travers Packet Tracer la configuration d'un réseau sous l'adressage IPv6, le fonctionnement des protocoles <b>TCP</b> et <b>UDP</b>, ainsi que le système IPTABLES.<br>
+                Ci-dessous un exemple de topologie réseau que nous avons dû configurer avec IPv6.<br><br>
+                <img src="SAE11.png" alt="Aquò's aqui Image" class="competence-image"><br><br>
+                Par la suite, nous avons utilisé ces connaissances théoriques lors de travaux pratiques en binôme pour les appliquer dans un réseau réel. Nous avons de plus appris à configurer des <b>serveurs</b> (notamment <b>DHCP</b> et <b>DNS</b>) et des clients (<b>SSH</b> et <b>FTP</b>).<br>
+                L'ensemble de ces compétences couplé à un savoir théorique plus approfondi grâce à d'autres projets de réseau, nous a permis de concevoir des réseaux similaires à la topologie ci-dessous.<br><br>
+                <img src="z.png" alt="Aquò's aqui Image" class="competence-image"><br><br>
+                <b>Résultat</b> : J'ai finalement réussi à configurer ce réseau et à le rendre fonctionnel. J'ai pu m'en assurer grâce à des tests de fonctionnement dont des ping et des captures de données à l'aide du logiciel Wireshark.<br><br>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rémi Combette • Portfolio personnel</p>
+    </footer>
+</body>
+</html>

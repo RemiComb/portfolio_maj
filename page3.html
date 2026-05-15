@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Expériences - Portfolio Rémi Combette</title>
+    <link rel="stylesheet" href="style1.css" />
+    <style>
+        /* ── Améliorations visuelles page Expériences ── */
+
+        /* Titres de section plus apparents */
+        .exp-title-bar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .exp-title-bar::before {
+            content: '';
+            display: block;
+            width: 5px;
+            height: 32px;
+            background: linear-gradient(to bottom, #2a1dd7, #5a4fff);
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+        .exp-title-bar h3 {
+            color: #1a10c0;
+            font-size: 21px;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: -0.2px;
+        }
+
+        /* Badge date */
+        .exp-date-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #2a1dd7, #5a4fff);
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 3px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            letter-spacing: 0.3px;
+        }
+
+        /* Séparateur entre blocs */
+        .experience-block {
+            padding-bottom: 36px;
+            margin-bottom: 36px;
+            border-bottom: 1px solid #e0e4f5;
+        }
+        .experience-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        /* Logo entreprise aligné à droite */
+        .exp-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .exp-logo {
+            width: 90px;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            flex-shrink: 0;
+        }
+
+        /* Labels mis en évidence : Sujet / Travaux réalisés */
+        .exp-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: linear-gradient(135deg, #2a1dd7, #5a4fff);
+            color: white;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 4px 14px 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            margin-top: 6px;
+            letter-spacing: 0.2px;
+        }
+        .exp-label-inline {
+            font-weight: 700;
+            color: #2a1dd7;
+            border-left: 3px solid #2a1dd7;
+            padding-left: 8px;
+            display: block;
+            margin: 14px 0 6px 0;
+            font-size: 17px;
+        }
+
+        /* Images du stage centrées sous le texte */
+        .exp-images-row {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 22px;
+            flex-wrap: wrap;
+        }
+        .exp-img-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .exp-img-card img {
+            width: 220px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(42,29,215,0.13);
+            border: 1px solid #e0e4f5;
+            background: #f5f6ff;
+            padding: 10px;
+        }
+        .exp-img-card .image-caption {
+            font-style: italic;
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            max-width: 220px;
+        }
+
+        /* Image lycée plus grande */
+        .experience-image-large {
+            max-width: 75% !important;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="p250.jpg" alt="Photo de profil" class="profile-img" />
+            <div class="header-text">
+                <h1>Portfolio de Rémi Combette</h1>
+                <p>Étudiant en 3ème année de BUT Réseaux &amp; Télécoms - parcours Cybersécurité</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="index.html">À propos de moi</a></li>
+            <li><a href="page2.html">Formation</a></li>
+            <li><a href="page3.html" class="active">Expériences</a></li>
+            <li><a href="page4.html">Compétences</a></li>
+            <li><a href="page5.html">Projets</a></li>
+            <li><a href="page6.html">Divers</a></li>
+            <li><a href="page7.html">Contact</a></li>
+            <li><a href="page8.html">CV</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="banner">
+            <h2>Expériences professionnelles</h2>
+
+            <!-- ── Stage Groupe Noemis ── -->
+            <div class="experience-block">
+                <span class="exp-date-badge">Avril – Juin 2025</span>
+                <div class="exp-header-row">
+                    <div class="exp-title-bar">
+                        <h3>Stage chez Groupe Noemis</h3>
+                    </div>
+                    <img src="noemis.png" alt="Logo Noemis" class="exp-logo" />
+                </div>
+
+                <p><strong>Noemis – IP Technologies and Human Inside, Clermont-Ferrand (63)</strong></p>
+
+                <p>
+                    <strong>Noemis</strong> est une entreprise spécialisée dans les solutions de
+                    <strong>vidéosurveillance</strong> et les <strong>infrastructures réseau</strong>.
+                    Le <strong>pôle service</strong> dans lequel je travaille intervient régulièrement pour
+                    configurer des ordinateurs destinés à la gestion de caméras ou au stockage de données vidéo.
+                    Ces machines, livrées vierges (sans système d'exploitation), doivent être configurées selon
+                    les besoins des clients (OS spécifique, <strong>configuration réseau</strong>, sessions multiples, etc.).
+                </p>
+
+                <div class="exp-label">📋 Sujet</div>
+                <p>Amélioration du système de déploiement <strong>MDT/WDS</strong></p>
+
+                <p>
+                    Le stage consistait à optimiser le serveur <strong>MDT/WDS</strong> existant, principalement utilisé pour le
+                    déploiement de <strong>Windows 10</strong>, afin de le rendre compatible avec de nouveaux environnements comme
+                    <strong>Windows 11</strong>, <strong>AlmaLinux</strong> et <strong>Windows Server 2025</strong>.
+                    Les scripts de configuration existants pour Windows 10 n'étaient pas compatibles avec Windows 11, qui se limitait à
+                    l'installation de quelques applications (Chrome, VLC, Notepad++) sans automatisation poussée.
+                </p>
+
+                <div class="exp-label">🛠️ Travaux réalisés</div>
+                <ul class="custom-list">
+                    <li>– Suppression des applications non professionnelles (jeux, Xbox, etc.)</li>
+                    <li>– Personnalisation de la <strong>barre des tâches</strong> et de l'<strong>explorateur de fichiers</strong></li>
+                    <li>– Automatisation d'actions via la simulation de touches clavier (scripts <strong>VBS</strong>)</li>
+                    <li>– Intégration de nouveaux systèmes d'exploitation dans le serveur <strong>MDT/WDS</strong>, dont <strong>AlmaLinux</strong></li>
+                </ul>
+
+                <p>
+                    L'objectif est d'<strong>accélérer</strong> les installations tout en <strong>fiabilisant</strong> la configuration des machines livrées aux clients.
+                </p>
+
+                <!-- Image centrée sous le texte -->
+                <div class="exp-images-row">
+                    <div class="exp-img-card">
+                        <img src="Windows.png" alt="Logo Windows" />
+                        <span class="image-caption">Système utilisé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Jury Cordées ── -->
+            <div class="experience-block">
+                <span class="exp-date-badge">2024</span>
+                <div class="exp-title-bar">
+                    <h3>Jury aux Cordées de la Réussite</h3>
+                </div>
+                <p><strong>Lycée Gergovie – Clermont-Ferrand (63)</strong></p>
+                <p>
+                    L'objectif était d'aider des lycéens de filière professionnelle spécialisée en informatique pour leur soutenance de stage ou d'alternance.
+                    En tant que membre du jury, j'ai assisté aux oraux de plusieurs élèves, en évaluant leurs présentations et en leur donnant des conseils personnalisés pour s'améliorer.
+                </p>
+                <div class="image-container">
+                    <img src="lyc.jpg" alt="Lycée Gergovie" class="experience-image experience-image-large" />
+                    <p class="image-caption" style="text-align: center;">
+    Photo du Lycée Gergovie
+</p>
+                </div>
+            </div>
+
+            <!-- ── Travail saisonnier ── -->
+            <div class="experience-block">
+                <span class="exp-date-badge">Été 2023</span>
+                <div class="exp-title-bar">
+                    <h3>Travail saisonnier à Aquò's aqui</h3>
+                </div>
+                <p><strong>Saint-Laurent de Muret – Lozère (48)</strong></p>
+                <p>
+                    Aquò's aqui est une étape sur le chemin de Saint-Jacques-de-Compostelle. Ma mission consistait à accueillir les randonneurs et pèlerins, leur fournir repas, produits et assistance dans un cadre convivial.
+                    Cette expérience m'a permis de développer le sens de la relation client, d'apprendre à respecter des normes strictes et de recueillir des retours très satisfaisants sur mes prestations.
+                </p>
+                <div class="image-container">
+                    <p class="image-caption" style="text-align: center;">
+    ↓ Photo du stand de nourriture ↓
+</p>
+                    <img src="aquo.jpg" alt="Stand Aquò's aqui" class="experience-image experience-image-large" />
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rémi Combette • Portfolio personnel</p>
+    </footer>
+</body>
+</html>
